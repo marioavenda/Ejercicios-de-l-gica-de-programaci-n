@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Ejercicios de lógica de programción Java Script</h1>
+    <button onclick="diceNota()">Dice Nota</button>
+    <button onclick="calcularMedia()">Calcular la nota Media</button>
+    <script>
+        function diceNota(){
+            let nota=prompt("Dime la nota numérica")
+            let notaNum=Number(nota);
+            if (notaNum<0 || notaNum>10){
+                alert("Nota Erronea")
+                return;
+            }
+            if (notaNum<3){
+                alert("Muy deficiente")
+                                return;
+            }
+            if (notaNum>=3 && notaNum<5){
+                alert("Insuficiente")
+                                return;
+            }
+            if (notaNum>=5 && notaNum<6){
+                alert("Suficiente")
+                                return;
+            }
+            if (notaNum>=6 && notaNum<7){
+                alert("Bien")
+                                return;
+            }
+            if (notaNum>=7 && notaNum<9){
+                alert("Notable")
+                                 return;   
+            }
+            if (notaNum>=9 && notaNum<10){
+                alert("Sobresaliente")
+                                    return;
+            }
+            if (notaNum=10){
+                alert("Matricula de honor")
+                                    return;
+            }
+        }
+        function calcularMedia() {
+            let n1 = Number(prompt("Dime la primera nota"));
+            let n2 = Number(prompt("Dime la segunda nota"));
+            let n3 = Number(prompt("Dime la tercera nota"));
+
+            let media = (n1 + n2 + n3) / 3;
+
+            alert("La nota media es: " + media);
+            if (media<5){
+                alert("No pasa el curso")
+                return;
+            }
+            if (media<5){
+                alert("Pasa el curso")
+                return;
+            }
+
+}
+        
+    </script>
+</body>
+</html>
